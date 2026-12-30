@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://terblin-box-banheiro.vercel.app/sitemap.xml
+Sitemap: https://box.terblin.com.br/sitemap.xml
